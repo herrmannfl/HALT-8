@@ -1,4 +1,6 @@
-# HALT-8 — Conjunto de Instruções e Bugs Conhecidos
+# HALT-8
+
+Processador de 8 bits desenvolvido para fins acadêmicos utilizando a ferramenta Logisim-evolution (https://github.com/logisim-evolution/logisim-evolution).
 
 ## 📋 Conjunto de Instruções (ISA)
 
