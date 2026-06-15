@@ -1,4 +1,3 @@
----
 # HALT-8 — Conjunto de Instruções e Bugs Conhecidos
 
 ## 📋 Conjunto de Instruções (ISA)
